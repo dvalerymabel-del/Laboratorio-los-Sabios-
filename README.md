@@ -52,7 +52,10 @@ El programa muestra:
 
 <img width="976" height="514" alt="image" src="https://github.com/user-attachments/assets/be52d0ec-3635-422f-af00-549b3f9d8031" /> 
 
-<img width="978" height="506" alt="image" src="https://github.com/user-attachments/assets/096d1cbc-00e6-458e-b705-519be3251a35" />
+<img width="978" height="506" alt="image" src="https://github.com/user-attachments/assets/096d1cbc-00e6-458e-b705-519be3251a35" /> 
+
+<img width="979" height="502" alt="image" src="https://github.com/user-attachments/assets/025e5dd1-b65d-46fc-8d16-91bbc5b79b69" />
+
 
 
 
